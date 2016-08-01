@@ -6,3 +6,7 @@ based on a widely used method called MCCC (multi-channel cross-correlation) deve
 Installing
 ----------
 See the [Installation Page](https://github.com/ASankaran/AIMBAT_Qt/wiki/Installation).
+
+Using ttpick
+------------
+See the [Basic Usage Page](https://github.com/ASankaran/AIMBAT_Qt/wiki/Basic-Usage).
