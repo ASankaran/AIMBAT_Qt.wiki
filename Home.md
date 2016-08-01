@@ -14,3 +14,7 @@ See the [Creating Pickle Files Page](https://github.com/ASankaran/AIMBAT_Qt/wiki
 Using ttpick
 ------------
 See the [Basic Usage Page](https://github.com/ASankaran/AIMBAT_Qt/wiki/Basic-Usage).
+
+Changing Visual Settings
+------------------------
+See the [Visual Settings Page](https://github.com/ASankaran/AIMBAT_Qt/wiki/Visual-Settings).
