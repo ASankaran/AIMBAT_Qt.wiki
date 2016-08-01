@@ -2,6 +2,8 @@ Overview
 --------
 AIMBAT-Qt can be installed on Mac OS, Linux, and Windows. However Mac OS and Linux are the preferred operating systems as the program has bugs when running on Windows.
 
+Installing
+----------
 Tested known working installation methods:
 	- OSX with Anaconda
 	- Linux with Anaconda
