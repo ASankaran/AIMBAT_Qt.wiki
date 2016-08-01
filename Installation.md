@@ -7,6 +7,7 @@ Installing
 Tested known working installation methods:
 - OSX with Anaconda
 - Linux with Anaconda
+- Linux without Anaconda
 - Windows without Anaconda (Reading from pkl files is broken. Must pass SAC files individually)
 Other installation methods should work, but are untested
 
