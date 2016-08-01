@@ -2,7 +2,7 @@ ttpick.py
 =========
 In general you will work with the buttons in AIMBAT-Qt from left to right.
 
-Open the ttpick interface by running "ttpick.py -p P eventfile.pkl"
+Open the ttpick interface by running `ttpick.py -p P eventfile.pkl`.
 
 Button Functions
 ----------------
