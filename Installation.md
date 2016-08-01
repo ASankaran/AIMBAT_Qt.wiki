@@ -5,9 +5,9 @@ AIMBAT-Qt can be installed on Mac OS, Linux, and Windows. However Mac OS and Lin
 Installing
 ----------
 Tested known working installation methods:
-	- OSX with Anaconda
-	- Linux with Anaconda
-	- Windows without Anaconda (Reading from pkl files is broken. Must pass SAC files individually)
+- OSX with Anaconda
+- Linux with Anaconda
+- Windows without Anaconda (Reading from pkl files is broken. Must pass SAC files individually)
 Other installation methods should work, but are untested
 
 Note: If you already have a library installed you should be able to skip the step
