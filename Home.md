@@ -7,6 +7,10 @@ Installing
 ----------
 See the [Installation Page](https://github.com/ASankaran/AIMBAT_Qt/wiki/Installation).
 
+Creating pkl files
+------------------
+See the [Creating Pickle Files Page](https://github.com/ASankaran/AIMBAT_Qt/wiki/Creating-Pickle-Files).
+
 Using ttpick
 ------------
 See the [Basic Usage Page](https://github.com/ASankaran/AIMBAT_Qt/wiki/Basic-Usage).
