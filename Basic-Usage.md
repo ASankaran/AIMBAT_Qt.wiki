@@ -1,5 +1,5 @@
-Usage
------
+Usage of ttpick
+===============
 In general you will work with the buttons in AIMBAT-Qt from left to right.
 
 Button Functions
