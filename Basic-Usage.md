@@ -50,6 +50,7 @@ Button Functions
 	- Writes sac headers and option to pkl file
 - Quit
 	- Exits the program
+
 Picking Travel Times for an Event
 ---------------------------------
 - Filter data at anytime if needed
