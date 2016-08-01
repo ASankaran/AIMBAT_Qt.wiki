@@ -1,3 +1,4 @@
 Converting SAC files into a pkl file
 ------------------------------------
-`sac2pkl.py -s <filenames> -o <outputfile>.pkl -d <sample rate>`
+- Move to folder containing SAC files
+- Run `sac2pkl.py -s <filenames> -o <outputfile>.pkl -d <sample rate>`
