@@ -1,1 +1,1 @@
-![InitalLoad](../blob/master/images/InitalLoad.png)
+![InitalLoad](../raw/master/images/InitalLoad.png)
