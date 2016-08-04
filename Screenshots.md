@@ -1,1 +1,1 @@
-![InitalLoad](../raw/master/images/InitalLoad.png)
+![InitalLoad](https://raw.githubusercontent.com/wiki/ASankaran/AIMBAT_Qt/images/InitialLoad.png)
