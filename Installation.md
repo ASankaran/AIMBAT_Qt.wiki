@@ -31,6 +31,8 @@ Note: If you already have a library installed you should be able to skip the ste
 			- cd aimbat_qt
 			- sudo python setup.py build --fcompiler=gfortran
 			- sudo python setup.py install
+		- Install GMT and add to PATH
+			- http://gmt.soest.hawaii.edu/projects/gmt/wiki/Installing#MacOSX
 	- Without using Anaconda
 		- Install Python 2.7 from https://www.python.org/downloads/
 			- PyQt is reportedly not compatible with the OS X preinstalled version
@@ -56,6 +58,8 @@ Note: If you already have a library installed you should be able to skip the ste
 			- cd aimbat_qt
 			- sudo python setup.py build --fcompiler=gfortran
 			- sudo python setup.py install
+		- Install GMT and add to PATH
+			- http://gmt.soest.hawaii.edu/projects/gmt/wiki/Installing#MacOSX
 
 - Linux
 	- Using Anaconda (Python 2.7)
@@ -74,6 +78,8 @@ Note: If you already have a library installed you should be able to skip the ste
 			- cd aimbat_qt
 			- sudo python setup.py build --fcompiler=gfortran
 			- sudo python setup.py install
+		- Install GMT and add to PATH
+			- http://gmt.soest.hawaii.edu/projects/gmt/wiki/Installing#Linux
 	- Without using Anaconda
 		- Python 2.7 should be included by default
 		- Install Numpy
@@ -98,6 +104,8 @@ Note: If you already have a library installed you should be able to skip the ste
 			- cd aimbat_qt
 			- sudo python setup.py build --fcompiler=gfortran
 			- sudo python setup.py install
+		- Install GMT and add to PATH
+			- http://gmt.soest.hawaii.edu/projects/gmt/wiki/Installing#Linux
 
 
 - Windows
@@ -130,6 +138,8 @@ Note: If you already have a library installed you should be able to skip the ste
 			- cd aimbat_qt
 			- python setup.py build --fcompiler=gfortran
 			- python setup.py install
+		- Install GMT and add to PATH
+			- http://gmt.soest.hawaii.edu/projects/gmt/wiki/Installing#Windows
 	- Without using Anaconda
 		- Install Python 2.7 from https://www.python.org/downloads/
 		- Install Numpy
@@ -167,3 +177,5 @@ Note: If you already have a library installed you should be able to skip the ste
 			- cd aimbat_qt
 			- python setup.py build --fcompiler=gfortran
 			- python setup.py install
+		- Install GMT and add to PATH
+			- http://gmt.soest.hawaii.edu/projects/gmt/wiki/Installing#Windows
