@@ -9,3 +9,27 @@ ttpick on Linux Mint
 ttpick on Windows 10
 ====================
 ![ttpick_win10](https://raw.githubusercontent.com/wiki/ASankaran/AIMBAT_Qt/images/ttpick_windows10.png)
+
+Deselecting seismograms
+=======================
+![deselecting_seismograms](https://raw.githubusercontent.com/wiki/ASankaran/AIMBAT_Qt/images/DeselectedSeismograms.png)
+
+Sorting
+=======
+![sorting](https://raw.githubusercontent.com/wiki/ASankaran/AIMBAT_Qt/images/Sorting.png)
+
+Refining T2 picks
+=================
+![refining_t2](https://raw.githubusercontent.com/wiki/ASankaran/AIMBAT_Qt/images/T2Synced.png)
+
+Finalizing
+==========
+![finalizing](https://raw.githubusercontent.com/wiki/ASankaran/AIMBAT_Qt/images/Finalized.png)
+
+Filtering
+=========
+![filtering](https://raw.githubusercontent.com/wiki/ASankaran/AIMBAT_Qt/images/Filtering.png)
+
+SAC P2
+======
+![sac_p2](https://raw.githubusercontent.com/wiki/ASankaran/AIMBAT_Qt/images/SACP2.png)
