@@ -1,3 +1,5 @@
+Click images to view them full size.
+
 ttpick on OSX
 =============
 [![ttpick_osx](https://raw.githubusercontent.com/wiki/ASankaran/AIMBAT_Qt/images/InitialLoad.png)](https://raw.githubusercontent.com/wiki/ASankaran/AIMBAT_Qt/images/InitialLoad.png)
