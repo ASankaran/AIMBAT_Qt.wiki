@@ -1,6 +1,6 @@
 ttpick on OSX
 =============
-![ttpick_osx](https://raw.githubusercontent.com/wiki/ASankaran/AIMBAT_Qt/images/InitialLoad.png)
+[![ttpick_osx](https://raw.githubusercontent.com/wiki/ASankaran/AIMBAT_Qt/images/InitialLoad.png)](https://raw.githubusercontent.com/wiki/ASankaran/AIMBAT_Qt/images/InitialLoad.png)
 
 ttpick on Linux Mint
 ====================
