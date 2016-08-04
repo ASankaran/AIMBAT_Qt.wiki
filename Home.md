@@ -18,3 +18,7 @@ See the [Basic Usage Page](https://github.com/ASankaran/AIMBAT_Qt/wiki/Basic-Usa
 Changing Visual Settings
 ------------------------
 See the [Visual Settings Page](https://github.com/ASankaran/AIMBAT_Qt/wiki/Visual-Settings).
+
+Screenshots
+-----------
+See the [Screenshots Page](https://github.com/ASankaran/AIMBAT_Qt/wiki/Screenshots)
